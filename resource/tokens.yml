@@ -1,0 +1,12 @@
+users:
+  - id: "id1"
+    name: "aa"
+    s3:
+      ak: "a"
+      sk: "s"
+
+  - id: "id2"
+    name: "aa"
+    s3:
+      ak: "a"
+      sk: "s"
